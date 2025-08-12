@@ -1,0 +1,24 @@
+phonenumbers
+tkintermapview
+opencage
+# 📱 Phone Number Tracker
+
+Application de localisation de numéros de téléphone avec interface graphique, utilisant les données d'opérateurs et la géolocalisation.
+
+![Demo Screenshot](demo.png) *(Remplacez par une capture réelle)*
+
+## ✨ Fonctionnalités
+
+- Localisation approximative par numéro de téléphone
+- Identification de l'opérateur (mobile)
+- Affichage sur carte interactive (Google Maps)
+- Adresse approximative avec coordonnées GPS
+- Interface simple et intuitive
+
+## 📦 Prérequis
+
+- Python 3.8+
+- Clé API OpenCage (gratuite)
+
+## 🛠 Installation
+
