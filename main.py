@@ -12,7 +12,7 @@ class PhoneTracker:
         self.root.geometry("750x850")
         
         # Configuration de la clé API
-        self.API_KEY = "04b67f6ef9f04c21a6a3c16783ee9c49"  # ← REMPLACEZ CE TEXTE par votre vraie clé
+        self.API_KEY = "la clé API"  # ← REMPLACEZ CE TEXTE par votre vraie clé
         
         self.setup_ui()
         
